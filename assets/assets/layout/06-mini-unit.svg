@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 325.56 171.59">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        fill: none;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-3, .cls-4 {
+        stroke-width: .2px;
+      }
+
+      .cls-1, .cls-4 {
+        stroke: #ccc;
+      }
+
+      .cls-2 {
+        stroke-width: .5px;
+      }
+
+      .cls-2, .cls-3 {
+        stroke: #000;
+      }
+
+      .cls-5 {
+        fill: #ffcacc;
+      }
+
+      .cls-4 {
+        stroke-dasharray: 1.01 3.02;
+      }
+
+      .cls-6 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-7 {
+        font-family: MiSansVF, 'MiSans VF';
+        font-size: 4.03px;
+        font-variation-settings: 'wght' 330;
+      }
+    </style>
+  </defs>
+  <g>
+    <path class="cls-2" d="M21.1,146.73c-2.49,0-4.64,1.67-5.67,4.08,1.03,2.41,3.18,4.08,5.67,4.08s4.64-1.67,5.67-4.08c-1.03-2.41-3.18-4.08-5.67-4.08Z"/>
+    <circle class="cls-2" cx="21.1" cy="150.81" r="2.53"/>
+  </g>
+  <g>
+    <line class="cls-1" x1="32.96" y1="148.29" x2="33.46" y2="148.29"/>
+    <line class="cls-4" x1="36.48" y1="148.29" x2="304.52" y2="148.29"/>
+    <line class="cls-1" x1="306.03" y1="148.29" x2="306.53" y2="148.29"/>
+  </g>
+  <g>
+    <line class="cls-1" x1="32.96" y1="148.29" x2="33.39" y2="148.04"/>
+    <line class="cls-4" x1="36" y1="146.53" x2="268.14" y2="12.51"/>
+    <line class="cls-1" x1="269.44" y1="11.75" x2="269.88" y2="11.5"/>
+  </g>
+  <line class="cls-3" x1="32.96" y1="148.29" x2="296.32" y2="81.58"/>
+  <polygon class="cls-5" points="64.43 148.29 57.7 144.75 57.7 134.06 64.43 137.6 64.43 148.29"/>
+  <polygon class="cls-5" points="95.91 148.29 82.41 141.19 82.41 119.74 95.91 126.84 95.91 148.29"/>
+  <polygon class="cls-5" points="159 148.29 132.05 134.12 132.05 91.29 159 105.47 159 148.29"/>
+  <polygon class="cls-5" points="284.75 148.29 230.76 119.9 230.76 34.12 284.75 62.51 284.75 148.29"/>
+  <polygon class="cls-5" points="48.7 148.29 45.33 146.52 45.33 141.17 48.7 142.94 48.7 148.29"/>
+  <text class="cls-7" transform="translate(42.79 156.67)"><tspan x="0" y="0">2mm</tspan></text>
+  <text class="cls-7" transform="translate(59.69 156.67)"><tspan x="0" y="0">4mm</tspan></text>
+  <text class="cls-7" transform="translate(91.09 156.67)"><tspan x="0" y="0">8mm</tspan></text>
+  <text class="cls-7" transform="translate(153.27 156.67)"><tspan x="0" y="0">16mm</tspan></text>
+  <text class="cls-7" transform="translate(278.91 156.67)"><tspan class="cls-6" x="0" y="0">3</tspan><tspan x="2.3" y="0">2mm</tspan></text>
+  <line class="cls-3" x1="230.76" y1="98.18" x2="257.75" y2="91.34"/>
+  <line class="cls-3" x1="132.03" y1="123.19" x2="145.52" y2="119.79"/>
+  <line class="cls-3" x1="82.41" y1="135.76" x2="89.16" y2="134.05"/>
+  <line class="cls-3" x1="57.69" y1="142.02" x2="61.07" y2="141.17"/>
+  <line class="cls-3" x1="45.33" y1="145.16" x2="47.01" y2="144.73"/>
+</svg>

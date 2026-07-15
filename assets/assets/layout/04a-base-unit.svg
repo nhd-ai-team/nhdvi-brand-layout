@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 395 238.43">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: none;
+        stroke: #e1262b;
+        stroke-width: .5px;
+      }
+
+      .cls-3 {
+        fill: #f7747e;
+      }
+
+      .cls-2 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-4 {
+        fill: #ffcacc;
+      }
+    </style>
+  </defs>
+  <rect class="cls-4" x="193.5" y="-14" width="8" height="258.44" transform="translate(312.72 -82.28) rotate(90)"/>
+  <rect class="cls-4" x="193.5" y="-6" width="8" height="258.44" transform="translate(320.72 -74.28) rotate(90)"/>
+  <rect class="cls-4" x="193.5" y="22.81" width="8" height="258.44" transform="translate(349.53 -45.47) rotate(90)"/>
+  <rect class="cls-4" x="193.5" y="30.81" width="8" height="258.44" transform="translate(357.53 -37.47) rotate(90)"/>
+  <rect class="cls-4" x="193.5" y="-50.82" width="8" height="258.44" transform="translate(275.9 -119.1) rotate(90)"/>
+  <rect class="cls-4" x="193.5" y="-42.82" width="8" height="258.44" transform="translate(283.9 -111.1) rotate(90)"/>
+  <rect class="cls-4" x="60.28" y="45.58" width="8" height="147.27"/>
+  <rect class="cls-4" x="60.28" y="45.58" width="274.44" height="8"/>
+  <rect class="cls-4" x="60.28" y="184.85" width="274.44" height="8"/>
+  <rect class="cls-4" x="326.72" y="45.58" width="8" height="147.27"/>
+  <rect class="cls-4" x="120.89" y="53.58" width="8" height="131.27"/>
+  <rect class="cls-4" x="128.89" y="53.58" width="8" height="131.27"/>
+  <line class="cls-2" x1="128.89" y1="45.58" x2="128.89" y2="192.85"/>
+  <rect class="cls-4" x="189.5" y="53.58" width="8" height="131.27"/>
+  <rect class="cls-4" x="197.5" y="53.58" width="8" height="131.27"/>
+  <rect class="cls-4" x="258.11" y="53.58" width="8" height="131.27"/>
+  <rect class="cls-4" x="266.11" y="53.58" width="8" height="131.27"/>
+  <line class="cls-2" x1="266.11" y1="45.58" x2="266.11" y2="192.85"/>
+  <line class="cls-2" x1="334.72" y1="156.03" x2="60.28" y2="156.03"/>
+  <line class="cls-2" x1="334.72" y1="82.4" x2="60.28" y2="82.4"/>
+  <g>
+    <rect class="cls-3" x="189.5" y="111.22" width="4" height="4"/>
+    <rect class="cls-3" x="193.5" y="115.22" width="4" height="4"/>
+  </g>
+  <g>
+    <rect class="cls-3" x="60.28" y="184.85" width="4" height="4"/>
+    <rect class="cls-3" x="64.28" y="188.85" width="4" height="4"/>
+  </g>
+  <g>
+    <rect class="cls-3" x="326.72" y="45.58" width="4" height="4"/>
+    <rect class="cls-3" x="330.72" y="49.58" width="4" height="4"/>
+  </g>
+  <g>
+    <rect class="cls-3" x="197.5" y="119.22" width="4" height="4"/>
+    <rect class="cls-3" x="201.5" y="123.22" width="4" height="4"/>
+  </g>
+  <line class="cls-2" x1="197.5" y1="45.58" x2="197.5" y2="192.85"/>
+  <line class="cls-2" x1="334.72" y1="119.22" x2="60.28" y2="119.22"/>
+  <rect class="cls-1" x="60.28" y="45.58" width="8" height="147.27"/>
+  <rect class="cls-1" x="60.28" y="45.58" width="274.44" height="8"/>
+  <rect class="cls-1" x="60.28" y="184.85" width="274.44" height="8"/>
+  <rect class="cls-1" x="326.72" y="45.58" width="8" height="147.27"/>
+</svg>

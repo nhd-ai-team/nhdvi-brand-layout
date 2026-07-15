@@ -1,0 +1,7 @@
+interface:
+  display_name: "NHD Brand Layout"
+  short_description: "Apply New Hongda brand layout and UI rules"
+  brand_color: "#E1262B"
+  default_prompt: "Use $nhdvi-brand-layout to optimize this layout according to NHD brand standards."
+policy:
+  allow_implicit_invocation: true

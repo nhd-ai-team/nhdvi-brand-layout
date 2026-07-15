@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 226 226">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #e1262b;
+      }
+
+      .cls-1, .cls-2 {
+        fill: none;
+        stroke-width: .5px;
+      }
+
+      .cls-3 {
+        fill: #ccc;
+      }
+
+      .cls-2 {
+        stroke: #ccc;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-4 {
+        fill: #ffcacc;
+      }
+    </style>
+  </defs>
+  <rect class="cls-4" x="68.85" y="41.26" width="6.58" height="134.57"/>
+  <rect class="cls-4" x="75.42" y="41.26" width="6.58" height="134.57"/>
+  <line class="cls-1" x1="75.42" y1="41.26" x2="75.42" y2="175.83"/>
+  <rect class="cls-4" x="106.42" y="41.26" width="6.58" height="134.57"/>
+  <rect class="cls-4" x="113" y="41.26" width="6.58" height="134.57"/>
+  <line class="cls-1" x1="113" y1="41.26" x2="113" y2="175.83"/>
+  <rect class="cls-4" x="144" y="41.26" width="6.58" height="134.57"/>
+  <rect class="cls-4" x="150.58" y="41.26" width="6.58" height="134.57"/>
+  <line class="cls-1" x1="150.58" y1="41.26" x2="150.58" y2="175.83"/>
+  <rect class="cls-1" x="44.42" y="41.26" width="137.16" height="134.57"/>
+  <g>
+    <line class="cls-2" x1="44.67" y1="184.74" x2="68.6" y2="184.74"/>
+    <rect class="cls-3" x="44.42" y="183.12" width=".5" height="3.25"/>
+    <rect class="cls-3" x="68.35" y="183.12" width=".5" height="3.25"/>
+  </g>
+  <g>
+    <line class="cls-2" x1="82.25" y1="184.74" x2="106.17" y2="184.74"/>
+    <rect class="cls-3" x="82" y="183.12" width=".5" height="3.25"/>
+    <rect class="cls-3" x="105.92" y="183.12" width=".5" height="3.25"/>
+  </g>
+  <g>
+    <line class="cls-2" x1="119.83" y1="184.74" x2="143.75" y2="184.74"/>
+    <rect class="cls-3" x="119.58" y="183.12" width=".5" height="3.25"/>
+    <rect class="cls-3" x="143.5" y="183.12" width=".5" height="3.25"/>
+  </g>
+  <g>
+    <line class="cls-2" x1="157.4" y1="184.74" x2="181.33" y2="184.74"/>
+    <rect class="cls-3" x="157.15" y="183.12" width=".5" height="3.25"/>
+    <rect class="cls-3" x="181.08" y="183.12" width=".5" height="3.25"/>
+  </g>
+</svg>
