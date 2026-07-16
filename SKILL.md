@@ -18,6 +18,7 @@ Use this skill to apply New Hongda's brand visual identity and layout rules to d
 ## Reference Routing
 
 - For any task: read `references/core-rules.md`.
+- For any visual styling, layout, UI, document, or review task: read `references/design-tokens.md`.
 - For choosing workflow and output type: read `references/scene-routing.md`.
 - For social/video, official account, website, sales files, AI tools, dashboards, office documents, presentations, or offline applications: read `references/application-patterns.md`.
 - For validation, review, acceptance tests, or "is this compliant": read `references/validation-rules.md`.
