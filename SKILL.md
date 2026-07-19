@@ -19,6 +19,7 @@ Use this skill to apply New Hongda's brand visual identity and layout rules to d
 
 - For any task: read `references/core-rules.md`.
 - For any visual styling, layout, UI, document, or review task: read `references/design-tokens.md`.
+- For Word or DOCX generation, editing, template work, or review: read `references/docx-rules.md` and use `assets/templates/nhd-report.dotx` as the required base.
 - For choosing workflow and output type: read `references/scene-routing.md`.
 - For social/video, official account, website, sales files, AI tools, dashboards, office documents, presentations, or offline applications: read `references/application-patterns.md`.
 - For validation, review, acceptance tests, or "is this compliant": read `references/validation-rules.md`.
@@ -56,6 +57,7 @@ python scripts/validate_scene_spec.py path/to/scene-spec.json
 ## Asset Use
 
 - Use `assets/assets/fonts/MiSans_VF.ttf` as the default font asset.
+- For DOCX work, start from `assets/templates/nhd-report.dotx` via `scripts/prepare_docx_from_template.py`; do not create an NHD Word document from Word defaults or a blank `Document()`.
 - Use `assets/assets/logo/logo_x.svg` for the standard digital logo when source artwork is needed.
 - Use files under `assets/assets/layout/` as visual references for grid, margin, gutter, and mini-unit rules.
 - Use `assets/SVG/` for video end-card references.
@@ -64,4 +66,4 @@ python scripts/validate_scene_spec.py path/to/scene-spec.json
 
 ## Quality Bar
 
-A result is not acceptable if it stretches the logo, uses non-NHD primary colors, treats brand red as error red, uses a non-2x main grid, overlays small text directly on complex images, uses decorative graphics from Chapter 07 as finalized rules, or omits a compliance note for brand-sensitive work.
+A result is not acceptable if it stretches the logo, uses non-NHD primary colors, treats brand red as error red, uses a non-2x main grid, overlays small text directly on complex images, uses decorative graphics from Chapter 07 as finalized rules, omits a compliance note for brand-sensitive work, or creates a Word output without the NHD DOCX template and DOCX validation.

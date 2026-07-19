@@ -57,13 +57,17 @@ Table rules:
 - Tables prioritize scanability: aligned numbers, subtle borders, sticky headers when useful, and restrained color.
 - Navigation should be quiet and work-focused; avoid marketing-style oversized hero layouts for operational tools.
 
-## Office, PPT, Word, PDF, HTML
+## Office, PPT, PDF, HTML
 
 - External-facing documents use full brand header/footer and stricter logo placement.
 - Internal documents may be simpler but should keep typography, color, tables, and headings consistent.
 - Presentations should standardize cover, section page, data page, case page, conclusion page, and ending page.
-- Word/PDF/HTML reports should standardize title page, headings, tables, numbered lists, figure captions, and page metadata.
+- PDF/HTML reports should standardize title page, headings, tables, numbered lists, figure captions, and page metadata.
 - Email templates should keep title and key point hierarchy clear; external emails use formal signature and company information.
+
+## Word And DOCX
+
+Read `docx-rules.md` instead of applying the generic office rules above. Every DOCX output starts from the NHD template and uses named Word styles, including the cover, headings, body, table, header, footer, and page field.
 
 ## Offline And Physical Applications
 

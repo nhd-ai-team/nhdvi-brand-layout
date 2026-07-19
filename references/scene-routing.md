@@ -12,7 +12,8 @@ Use this file to choose workflow, references, and output structure.
 | "做一个报价单 / PI / Price List" | Use sales document pattern in `application-patterns.md`; keep table, totals, terms, bank, seal, and page modules fixed. |
 | "做官网 / Banner / 公众号封面" | Use website/social dimensions and image overlay rules. |
 | "做 AI 工具 / 数据看板 / Web UI" | Use UI density, navigation, table, state-color, and contrast rules. |
-| "做 PPT / Word / PDF / HTML 汇报" | Use office document hierarchy, cover, section, data, table, conclusion, and end-page patterns. |
+| "做 PPT / PDF / HTML 汇报" | Use office document hierarchy, cover, section, data, table, conclusion, and end-page patterns. |
+| "做 Word / DOCX 汇报、报价单、PI、Price List" | Read `docx-rules.md`, prepare `nhd-report.dotx` as the working DOCX base, apply named NHD styles, then run DOCX validation. |
 
 ## Scene Inputs To Ask Or Infer
 
