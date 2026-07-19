@@ -54,6 +54,12 @@ For machine-checkable specs, use `references/scene-spec-format.md` and optionall
 python scripts/validate_scene_spec.py path/to/scene-spec.json
 ```
 
+For DOCX output, run the required hard gate after rendering:
+
+```bash
+python scripts/validate_docx.py path/to/report.docx
+```
+
 ## Asset Use
 
 - Use `assets/assets/fonts/MiSans_VF.ttf` as the default font asset.

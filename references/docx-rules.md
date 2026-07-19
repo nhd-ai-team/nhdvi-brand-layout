@@ -13,7 +13,7 @@ Use this file and `assets/templates/nhd-report.dotx` for every NHD Word report, 
    ```
 
 2. Apply the named styles below to every heading, body paragraph, caption, table, and footer. Do not use Word's `Title` or `Heading 1/2/3` styles.
-3. Render the final DOCX and run `scripts/validate_docx.py` before delivery.
+3. Render the final DOCX and run `scripts/validate_docx.py` before delivery. A validator failure blocks delivery.
 
 `python-docx` cannot open a true `.dotx` package directly. The preparation step preserves the template's styles, logo, header, footer, and page geometry while making the working file a valid `.docx`.
 
@@ -46,3 +46,7 @@ The type sizes above are the current skill defaults derived from the approved ty
 
 - Install MiSans before final Word rendering. The template declares `MiSans VF`; the font file is bundled at `assets/assets/fonts/MiSans_VF.ttf`.
 - The local LibreOffice probe confirms the bundled variable font resolves to MiSans Semibold. Verify variable-weight behavior in the target Microsoft Word version before approving it for production; provide static MiSans faces if Word falls back to a single instance.
+
+## Required Validation
+
+`scripts/validate_docx.py` fails a DOCX when its NHD style fingerprint, template header logo, or footer page field is absent; when a heading uses a non-NHD color; when text uses a non-MiSans font; or when a data table has a completely blank first row. It returns a Warning, rather than a failure, when brand red appears in text that also contains `注意`、`风险`、`警告`、`warning`, or `risk`.
