@@ -25,12 +25,26 @@ REQUIRED_STYLES = {
     "NHD Heading 1",
     "NHD Heading 2",
     "NHD Heading 3",
+    "NHD Heading 4",
+    "NHD Heading 5",
     "NHD Caption",
     "NHD Footer",
     "NHD Table",
 }
-HEADING_STYLES = {"NHD Report Title", "NHD Heading 1", "NHD Heading 2", "NHD Heading 3"}
+HEADING_STYLES = {
+    "NHD Report Title",
+    "NHD Heading 1",
+    "NHD Heading 2",
+    "NHD Heading 3",
+    "NHD Heading 4",
+    "NHD Heading 5",
+}
 SEMANTIC_WARNING = re.compile(r"注意|风险|警告|warning|risk", re.IGNORECASE)
+# Word built-in heading/title styles render blue from the theme even when no
+# explicit color is set, so flag them by identity rather than by color. Match
+# both the styleId form (e.g. "Heading1", "Title") and the display-name form
+# (e.g. "heading 1", "Title").
+BUILTIN_HEADING = re.compile(r"^(heading\s*[1-9]|title|subtitle)$", re.IGNORECASE)
 
 
 @dataclass(frozen=True)
@@ -139,7 +153,12 @@ def has_header_logo(archive: zipfile.ZipFile) -> bool:
 def validate(path: Path) -> dict:
     failures: list[str] = []
     warnings: list[str] = []
-    details: dict[str, list[str]] = {"heading_color": [], "font": [], "empty_table_header": []}
+    details: dict[str, list[str]] = {
+        "heading_color": [],
+        "builtin_style": [],
+        "font": [],
+        "empty_table_header": [],
+    }
 
     with zipfile.ZipFile(path) as archive:
         styles, ids_by_name = load_styles(archive)
@@ -158,7 +177,12 @@ def validate(path: Path) -> dict:
                 text = text_of(paragraph)
                 if not text:
                     continue
-                style_name, inherited = resolve_style(paragraph_style_id(paragraph), styles)
+                style_id = paragraph_style_id(paragraph)
+                style_name, inherited = resolve_style(style_id, styles)
+                if (style_id and BUILTIN_HEADING.match(style_id)) or BUILTIN_HEADING.match(style_name):
+                    message = f"{part_name}: Word built-in heading style {style_name or style_id!r} in {text[:80]!r}"
+                    failures.append(message)
+                    details["builtin_style"].append(message)
                 colors: set[str] = set()
                 for _, values in run_properties(paragraph, inherited):
                     font = values.get("font")

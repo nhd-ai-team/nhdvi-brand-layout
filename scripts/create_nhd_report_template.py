@@ -160,6 +160,8 @@ def build(output: Path) -> None:
     add_paragraph_style(document, "NHD Heading 1", size=24, color=GRAY_100, bold=True, line_spacing=1.25, before=24, after=12)
     add_paragraph_style(document, "NHD Heading 2", size=18, color=GRAY_100, bold=True, line_spacing=1.3, before=20, after=8)
     add_paragraph_style(document, "NHD Heading 3", size=15, color=GRAY_100, bold=True, line_spacing=1.4, before=16, after=6)
+    add_paragraph_style(document, "NHD Heading 4", size=13, color=GRAY_100, bold=True, line_spacing=1.4, before=14, after=4)
+    add_paragraph_style(document, "NHD Heading 5", size=12, color=GRAY_100, bold=True, line_spacing=1.4, before=12, after=4)
     add_paragraph_style(document, "NHD Caption", size=9, color=GRAY_50, bold=False, line_spacing=1.5, before=6, after=10)
     add_paragraph_style(document, "NHD Footer", size=8, color=GRAY_50, bold=False, line_spacing=1.4, before=0, after=0)
     add_table_style(document)

@@ -12,7 +12,7 @@ Use this file and `assets/templates/nhd-report.dotx` for every NHD Word report, 
      --output working-report.docx
    ```
 
-2. Apply the named styles below to every heading, body paragraph, caption, table, and footer. Do not use Word's `Title` or `Heading 1/2/3` styles.
+2. Apply the named styles below to every heading, body paragraph, caption, table, and footer. Do not use Word's built-in `Title`, `Subtitle`, or `Heading 1`–`Heading 9` styles; they render blue from the Word theme. When migrating a source document, map its `Heading 4` / `Heading 5` to `NHD Heading 4` / `NHD Heading 5` rather than collapsing them into `NHD Heading 3`, so deep outlines keep their level.
 3. Render the final DOCX and run `scripts/validate_docx.py` before delivery. A validator failure blocks delivery.
 
 `python-docx` cannot open a true `.dotx` package directly. The preparation step preserves the template's styles, logo, header, footer, and page geometry while making the working file a valid `.docx`.
@@ -26,6 +26,8 @@ Use this file and `assets/templates/nhd-report.dotx` for every NHD Word report, 
 | `NHD Heading 1` | MiSans VF | 24 pt | `#0F0F0F` | 700 | 1.25 | 24 / 12 pt |
 | `NHD Heading 2` | MiSans VF | 18 pt | `#0F0F0F` | 700 | 1.30 | 20 / 8 pt |
 | `NHD Heading 3` | MiSans VF | 15 pt | `#0F0F0F` | 700 | 1.40 | 16 / 6 pt |
+| `NHD Heading 4` | MiSans VF | 13 pt | `#0F0F0F` | 700 | 1.40 | 14 / 4 pt |
+| `NHD Heading 5` | MiSans VF | 12 pt | `#0F0F0F` | 700 | 1.40 | 12 / 4 pt |
 | `Normal` | MiSans VF | 11 pt | `#0F0F0F` | 400 | 1.70 | 0 / 8 pt |
 | `NHD Caption` | MiSans VF | 9 pt | `#757575` | 400 | 1.50 | 6 / 10 pt |
 | `NHD Footer` | MiSans VF | 8 pt | `#757575` | 400 | 1.40 | 0 / 0 pt |
@@ -49,4 +51,4 @@ The type sizes above are the current skill defaults derived from the approved ty
 
 ## Required Validation
 
-`scripts/validate_docx.py` fails a DOCX when its NHD style fingerprint, template header logo, or footer page field is absent; when a heading uses a non-NHD color; when text uses a non-MiSans font; or when a data table has a completely blank first row. It returns a Warning, rather than a failure, when brand red appears in text that also contains `注意`、`风险`、`警告`、`warning`, or `risk`.
+`scripts/validate_docx.py` fails a DOCX when its NHD style fingerprint, template header logo, or footer page field is absent; when any paragraph uses a Word built-in `Title` / `Subtitle` / `Heading 1`–`Heading 9` style (caught by style identity, even when the blue is theme-derived and carries no explicit color); when an NHD heading uses a non-NHD color; when text uses a non-MiSans font; or when a data table has a completely blank first row. It returns a Warning, rather than a failure, when brand red appears in text that also contains `注意`、`风险`、`警告`、`warning`, or `risk`.
