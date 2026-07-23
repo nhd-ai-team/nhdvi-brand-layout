@@ -41,6 +41,7 @@ Use this for review, acceptance, and regression testing.
 | Dashboard/UI | Status colors are semantic; navigation/current state uses brand red; table density stays readable. |
 | PPT/report | Cover, section, data, table, conclusion, and ending page hierarchy is consistent. |
 | Physical material | Viewing distance, print process, physical color, and supplier constraints are flagged. |
+| Word/DOCX | Start from the NHD DOCX template; run `validate_docx.py`; reject missing template fingerprint, blue/non-token headings, non-MiSans text, and blank data-table headers. |
 
 ## Acceptance Tests
 
