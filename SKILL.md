@@ -59,7 +59,7 @@ python scripts/validate_scene_spec.py path/to/scene-spec.json
 - Use files under `assets/assets/layout/` as visual references for grid, margin, gutter, and mini-unit rules.
 - Use `assets/SVG/` for video end-card references.
 - Use `assets/assets/homepage/` and `assets/assets/images/` as photography style references.
-- Use `assets/assets/seal/official-seal.png` only for sales-document or seal-zone examples; do not place a seal casually in marketing visuals.
+- Reserve a seal zone in sales documents when needed. Obtain any real seal artwork from the authorized document owner outside this skill and require human approval before use.
 
 ## Quality Bar
 

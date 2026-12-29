@@ -46,7 +46,7 @@ Table rules:
 - Use brand red or dark neutral for table header, not random highlight colors.
 - Align model, quantity, unit, price, and amount by column.
 - Use tabular numerals where possible.
-- Never place the official seal as decoration; only use it in the designated seal module.
+- Reserve the designated seal module without embedding seal artwork. A real seal requires an authorized source and human approval before placement.
 
 ## AI Tools, Dashboards, And Web UI
 

@@ -44,6 +44,8 @@ Use this for review, acceptance, and regression testing.
 
 ## Acceptance Tests
 
+`scripts/validate_scene_spec.py` checks declared JSON fields only. Its `SPEC_PASS` result does not certify the rendered document or image. `PASS_WITH_WARNINGS` still requires the listed review. Inspect the final artifact separately for logo integrity, text fit, contrast, image treatment, and source authorization.
+
 Use these sample prompts to forward-test the skill:
 
 - `我需要按照我们公司的版式标准进行版式优化。`
